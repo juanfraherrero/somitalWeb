@@ -60,6 +60,11 @@ const nextConfig = {
 				destination: "/actividades/colegios/actividad-en-las-sierras",
 				permanent: true, // 308 redirect
 			},
+			{
+				source: "/actividad-en-las-sierras",
+				destination: "/actividades/colegios/actividad-en-las-sierras",
+				permanent: true, // 308 redirect
+			},
 		];
 	},
 };
