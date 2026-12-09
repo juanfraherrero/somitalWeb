@@ -38,3 +38,5 @@ npm run dev
 ```
 
 `NEXT_PUBLIC_WTP_NUMBER` optionally overrides the WhatsApp number in `src/data/site.json`.
+
+`WHATSAPP_COMMUNITY_URL` holds the WhatsApp community invite link. It is server-only: buttons point to `/unirme`, which redirects to it, so the link never appears in the HTML or the repo. Without it, `/unirme` opens a chat asking to join.

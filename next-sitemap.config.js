@@ -10,6 +10,7 @@ const PRIORITIES = {
 module.exports = {
   siteUrl: "https://www.somital.com.ar",
   generateRobotsTxt: true,
+  exclude: ["/unirme"],
   changefreq: "weekly",
   priority: 0.7,
   transform: async (config, path) => ({
@@ -23,6 +24,7 @@ module.exports = {
       {
         userAgent: "*",
         allow: "/",
+        disallow: "/unirme",
       },
     ],
   },
